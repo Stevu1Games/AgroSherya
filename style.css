@@ -346,6 +346,7 @@ p {
 
 .call-to-action p {
     margin: 5px 0;
+    animation: pulse 3s infinite;
 }
 
 /* ===== АДАПТАЦИЯ ПОД МОБИЛЬНЫЕ УСТРОЙСТВА ===== */
@@ -497,4 +498,10 @@ p {
         padding: 4px 7px;
         font-size: 12px;
     }
+}
+
+@keyframes pulse {
+    0% {transform: scale(1);}
+    50% {transform: scale(1.2);}
+    100% {transform: scale(1);}
 }
