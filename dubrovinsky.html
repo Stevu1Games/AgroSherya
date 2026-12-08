@@ -4,39 +4,48 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ООО «Дубровинский» — АгроПритяжение</title>
+    <meta name="description" content="ООО «Дубровинский» — племенное хозяйство Нытвенского района по разведению КРС чёрно-пёстрой породы, 3,7 тыс. га пашни.">
     <link rel="icon" type="image/png" href="./IMGs/logo.png">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <header>
-        <img src="./IMGs/logo.png" alt="АгроШерья">
-        <p class="projectName"><strong>АгроПритяжение</strong></p>
-        <div class="headerLinks">
-            <a class="headerLink" href="./index.html" aria-disabled="false">Главная</a>
-            <a class="headerLink" href="./navigation.html" aria-disabled="false">Навигация</a>
-            <a class="headerLink" href="./news.html" aria-disabled="false">Новости</a>
+    <header class="site-header">
+        <img class="logo" src="./IMGs/logo.png" alt="Логотип АгроПритяжение">
+        <div class="header-title">
+            <p class="projectName">АгроПритяжение</p>
+            <span class="subtitle">Шерьинско-Чекменевское поселение</span>
         </div>
+        <nav class="headerLinks" aria-label="Основная навигация">
+            <a class="headerLink" href="./index.html">Главная</a>
+            <a class="headerLink" href="./navigation.html">Навигация</a>
+            <a class="headerLink" href="./news.html">Новости</a>
+        </nav>
     </header>
 
-    <main class="detail-page">
-        <nav class="breadcrumb">
-            <a href="navigation.html">← На главную</a>
+    <main class="wrap detail-page">
+        <nav class="breadcrumb" aria-label="Навигационная цепочка">
+            <a href="./navigation.html">← Ко всем точкам притяжения</a>
         </nav>
 
         <article class="detail-card">
-            <h1>ООО «Дубровинский»</h1>
-            <p class="location">📍 Нытвенский район, Пермский край</p>
+            <div class="detail-hero">
+                <img src="./IMGs/dubrovinsky.jpeg" alt="ООО «Дубровинский»" class="detail-img">
+            </div>
+            <div class="detail-inner">
+                <div class="card-top">
+                    <h1>ООО «Дубровинский»</h1>
+                    <p class="location">📍 Нытвенский район, Пермский край</p>
+                </div>
 
-            <img src="./IMGs/dubrovinsky.jpeg" alt="ООО Дубровинский" class="detail-img">
+                <div class="detail-text">
+                    <p><strong>ООО «Дубровинский»</strong> — одно из крупнейших сельхозпредприятий Нытвенского района. С конца 90-х годов входит в реестр племенных репродукторов РФ по разведению КРС чёрно-пёстрой породы.</p>
+                    <p>Хозяйство обрабатывает <strong>3,7 тыс. га</strong> пашни, из которых около 2 тыс. га занято зерновыми, остальное — травами для грубых и сочных кормов.</p>
+                    <p>Предприятие демонстрирует стабильный рост, здесь можно увидеть современные животноводческие комплексы и технологии заготовки кормов.</p>
 
-            <div class="detail-text">
-                <p><strong>ООО «Дубровинский»</strong> – одно из крупнейших сельхозпредприятий Нытвенского района. С конца 90-х годов входит в реестр племенных репродукторов РФ по разведению КРС черно-пестрой породы.</p>
-                <p>Хозяйство обрабатывает <strong>3,7 тыс. га</strong> пашни, из которых около 2 тыс. га занято зерновыми, остальное – травами для грубых и сочных кормов.</p>
-                <p>Предприятие демонстрирует стабильный рост, здесь можно увидеть современные животноводческие комплексы и технологии заготовки кормов.</p>
-
-                <h3>Контакты</h3>
-                <p><strong>Сайт:</strong> <a href="https://vestnikapk.ru/articles/kto-kormit-rossiyu/stabilnyy-rost-pokazateley/" target="_blank">статья о хозяйстве</a></p>
-                <p><strong>Адрес:</strong> Пермский край, Нытвенский район (уточняйте при бронировании экскурсии)</p>
+                    <h3>Контакты</h3>
+                    <p class="contact-line"><strong>Сайт:</strong> <a href="https://vestnikapk.ru/articles/kto-kormit-rossiyu/stabilnyy-rost-pokazateley/" target="_blank" rel="noopener">статья о хозяйстве</a></p>
+                    <p class="contact-line"><strong>Адрес:</strong> Пермский край, Нытвенский район (уточняйте при бронировании экскурсии)</p>
+                </div>
             </div>
         </article>
 
@@ -44,5 +53,10 @@
             <p>Знакомьтесь с передовым сельским хозяйством!</p>
         </div>
     </main>
+
+    <footer class="site-footer">
+        <p class="footer-brand">Приезжайте к нам — у нас интересно!</p>
+        <p>Разработано в рамках проекта «АгроПритяжение», 2026</p>
+    </footer>
 </body>
 </html>

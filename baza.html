@@ -3,44 +3,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="./IMGs/logo.png">
     <title>База отдыха «Шерья» — АгроПритяжение</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="База отдыха «Шерья» в д. Рыбхоз: домики, баня, тёплый бассейн, рыбалка на карпа, щуку и форель.">
+    <link rel="icon" type="image/png" href="./IMGs/logo.png">
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <header>
-        <img src="./IMGs/logo.png" alt="АгроШерья">
-        <p class="projectName"><strong>АгроПритяжение</strong></p>
-        <div class="headerLinks">
-            <a class="headerLink" href="./index.html" aria-disabled="false">Главная</a>
-            <a class="headerLink" href="./navigation.html" aria-disabled="false">Навигация</a>
-            <a class="headerLink" href="./news.html" aria-disabled="false">Новости</a>
+    <header class="site-header">
+        <img class="logo" src="./IMGs/logo.png" alt="Логотип АгроПритяжение">
+        <div class="header-title">
+            <p class="projectName">АгроПритяжение</p>
+            <span class="subtitle">Шерьинско-Чекменевское поселение</span>
         </div>
+        <nav class="headerLinks" aria-label="Основная навигация">
+            <a class="headerLink" href="./index.html">Главная</a>
+            <a class="headerLink" href="./navigation.html">Навигация</a>
+            <a class="headerLink" href="./news.html">Новости</a>
+        </nav>
     </header>
 
-    <main class="detail-page">
-        <nav class="breadcrumb">
-            <a href="navigation.html">← На главную</a>
+    <main class="wrap detail-page">
+        <nav class="breadcrumb" aria-label="Навигационная цепочка">
+            <a href="./navigation.html">← Ко всем точкам притяжения</a>
         </nav>
 
         <article class="detail-card">
-            <h1>База отдыха «Шерья»</h1>
-            <p class="location">📍 д. Рыбхоз, Нытвенский район</p>
+            <div class="detail-hero">
+                <img src="./IMGs/baza.jpg" alt="База отдыха «Шерья»" class="detail-img">
+            </div>
+            <div class="detail-inner">
+                <div class="card-top">
+                    <h1>База отдыха «Шерья»</h1>
+                    <p class="location">📍 д. Рыбхоз, Нытвенский район</p>
+                </div>
 
-            <img src="./IMGs/baza.jpg" alt="База отдыха" class="detail-img">
+                <div class="detail-text">
+                    <p>На базе в д. Рыбхоз вы можете:</p>
+                    <ul>
+                        <li>арендовать домик, беседку, баню, домик с сауной, тёплый бассейн, место в палаточном лагере, мангал;</li>
+                        <li>сходить на рыбалку и приготовить собственный улов (карп, щука, форель);</li>
+                        <li>после активного отдыха попариться в бане и искупаться в бассейне.</li>
+                    </ul>
+                    <p>Идеальное место для семейного отдыха и корпоративных выездов.</p>
 
-            <div class="detail-text">
-                <p>На базе в д. Рыбхоз вы можете:</p>
-                <ul>
-                    <li>арендовать домик, беседку, баню, домик с сауной, тёплый бассейн, место в палаточном лагере, мангал;</li>
-                    <li>сходить на рыбалку и приготовить собственный улов (карп, щука, форель);</li>
-                    <li>после активного отдыха попариться в бане и искупаться в бассейне.</li>
-                </ul>
-                <p>Идеальное место для семейного отдыха и корпоративных выездов.</p>
-
-                <h3>Контакты</h3>
-                <p><strong>Сайт:</strong> <a href="https://vk.com/baza_sherya" target="_blank">vk.com/baza_sherya</a></p>
-                <p><strong>Адрес:</strong> Пермский край, Нытвенский район, д. Рыбхоз</p>
+                    <h3>Контакты</h3>
+                    <p class="contact-line"><strong>Сайт:</strong> <a href="https://vk.com/baza_sherya" target="_blank" rel="noopener">vk.com/baza_sherya</a></p>
+                    <p class="contact-line"><strong>Адрес:</strong> Пермский край, Нытвенский район, д. Рыбхоз</p>
+                </div>
             </div>
         </article>
 
@@ -48,5 +57,10 @@
             <p>Отдыхайте активно!</p>
         </div>
     </main>
+
+    <footer class="site-footer">
+        <p class="footer-brand">Приезжайте к нам — у нас интересно!</p>
+        <p>Разработано в рамках проекта «АгроПритяжение», 2026</p>
+    </footer>
 </body>
 </html>

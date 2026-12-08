@@ -4,40 +4,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Конный клуб «Слобода» — АгроПритяжение</title>
+    <meta name="description" content="Конный клуб «Слобода» в с. Сергино: племенной репродуктор орловских рысаков, верховая езда, этно-кафе «Амбарчик».">
     <link rel="icon" type="image/png" href="./IMGs/logo.png">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <header>
-        <img src="./IMGs/logo.png" alt="АгроШерья">
-        <p class="projectName"><strong>АгроПритяжение</strong></p>
-        <div class="headerLinks">
-            <a class="headerLink" href="./index.html" aria-disabled="false">Главная</a>
-            <a class="headerLink" href="./navigation.html" aria-disabled="false">Навигация</a>
-            <a class="headerLink" href="./news.html" aria-disabled="false">Новости</a>
+    <header class="site-header">
+        <img class="logo" src="./IMGs/logo.png" alt="Логотип АгроПритяжение">
+        <div class="header-title">
+            <p class="projectName">АгроПритяжение</p>
+            <span class="subtitle">Шерьинско-Чекменевское поселение</span>
         </div>
+        <nav class="headerLinks" aria-label="Основная навигация">
+            <a class="headerLink" href="./index.html">Главная</a>
+            <a class="headerLink" href="./navigation.html">Навигация</a>
+            <a class="headerLink" href="./news.html">Новости</a>
+        </nav>
     </header>
 
-    <main class="detail-page">
-        <nav class="breadcrumb">
-            <a href="navigation.html">← На главную</a>
+    <main class="wrap detail-page">
+        <nav class="breadcrumb" aria-label="Навигационная цепочка">
+            <a href="./navigation.html">← Ко всем точкам притяжения</a>
         </nav>
 
         <article class="detail-card">
-            <h1>Конный клуб «Слобода»</h1>
-            <p class="location">📍 с. Сергино, ООО «Урожай»</p>
+            <div class="detail-hero">
+                <img src="./IMGs/sloboda.jpg" alt="Конный клуб «Слобода»" class="detail-img">
+            </div>
+            <div class="detail-inner">
+                <div class="card-top">
+                    <h1>Конный клуб «Слобода»</h1>
+                    <p class="location">📍 с. Сергино, ООО «Урожай»</p>
+                </div>
 
-            <img src="./IMGs/sloboda.jpg" alt="Конный клуб" class="detail-img">
+                <div class="detail-text">
+                    <p>Конный клуб «Слобода» находится в с. Сергино. Это <strong>племенной репродуктор</strong> по воспроизводству орловских рысаков.</p>
+                    <p>Здесь можно увидеть красивых лошадей, покататься верхом или в санях/повозке, покормить их лакомствами.</p>
+                    <p>На территории работает гостиница и этно-кафе «Амбарчик», где подают блюда местной кухни. Уникальная возможность прикоснуться к культуре коневодства.</p>
 
-            <div class="detail-text">
-                <p>Конный клуб «Слобода» находится в с. Сергино. Это <strong>племенной репродуктор</strong> по воспроизводству орловских рысаков.</p>
-                <p>Здесь можно увидеть красивых лошадей, покататься верхом или в санях/повозке, покормить их лакомствами.</p>
-                <p>На территории работает гостиница и этно-кафе «Амбарчик», где подают блюда местной кухни. Уникальная возможность прикоснуться к культуре коневодства.</p>
-
-                <h3>Контакты</h3>
-                <p><strong>Сайт:</strong> <a href="https://slobodasergino.ru/" target="_blank">slobodasergino.ru</a></p>
-                <p><strong>Кафе:</strong> <a href="https://slobodasergino.ru/cafe" target="_blank">slobodasergino.ru/cafe</a></p>
-                <p><strong>Адрес:</strong> Пермский край, Нытвенский район, с. Сергино</p>
+                    <h3>Контакты</h3>
+                    <p class="contact-line"><strong>Сайт:</strong> <a href="https://slobodasergino.ru/" target="_blank" rel="noopener">slobodasergino.ru</a></p>
+                    <p class="contact-line"><strong>Кафе:</strong> <a href="https://slobodasergino.ru/cafe" target="_blank" rel="noopener">slobodasergino.ru/cafe</a></p>
+                    <p class="contact-line"><strong>Адрес:</strong> Пермский край, Нытвенский район, с. Сергино</p>
+                </div>
             </div>
         </article>
 
@@ -45,5 +54,10 @@
             <p>Приезжайте к нам на лошадках!</p>
         </div>
     </main>
+
+    <footer class="site-footer">
+        <p class="footer-brand">Приезжайте к нам — у нас интересно!</p>
+        <p>Разработано в рамках проекта «АгроПритяжение», 2026</p>
+    </footer>
 </body>
 </html>

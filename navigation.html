@@ -1,175 +1,164 @@
 <!DOCTYPE html>
 <html lang="ru">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>АгроПритяжение - навигация</title>
-        <link rel="icon" type="image/png" href="./IMGs/logo.png">
-        <link rel="stylesheet" href="./style.css">
-        <style>
-            .headerLink[aria-disabled="true"] {
-                opacity: 0.6;
-                pointer-events: none;    /* «Навигация» не кликается */
-            }
-        </style>
-    </head>
-    <body>
-        <header>
-            <img src="./IMGs/logo.png" alt="АгроШерья">
-            <p class="projectName"><strong>АгроПритяжение</strong></p>
-            <div class="headerLinks">
-                <a class="headerLink" href="./index.html" aria-disabled="false">Главная</a>
-                <a class="headerLink" href="./navigation.html" aria-disabled="true">Навигация</a>
-                <a class="headerLink" href="./news.html" aria-disabled="false">Новости</a>
-            </div>
-        </header>
-        <main>
-            <!--Навигация по точкам притяжения-->
-            <section class="aboutProject">
-                <h1>Точки притяжения:</h1>
-                <p><span class="warning">Выберите объект</span> — карточки можно сортировать по местности или по алфавиту. Внутри каждой карточки есть ссылка на подробное описание.</p>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>АгроПритяжение — навигация</title>
+    <meta name="description" content="Точки притяжения Шерьинско-Чекменевского поселения: агрохолдинги, школа с агроклассами, база отдыха, конный клуб и храм.">
+    <link rel="icon" type="image/png" href="./IMGs/logo.png">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="site-header">
+        <img class="logo" src="./IMGs/logo.png" alt="Логотип АгроПритяжение">
+        <div class="header-title">
+            <p class="projectName">АгроПритяжение</p>
+            <span class="subtitle">Шерьинско-Чекменевское поселение</span>
+        </div>
+        <nav class="headerLinks" aria-label="Основная навигация">
+            <a class="headerLink" href="./index.html">Главная</a>
+            <a class="headerLink active" href="./navigation.html" aria-current="page">Навигация</a>
+            <a class="headerLink" href="./news.html">Новости</a>
+        </nav>
+    </header>
 
-                <!--Панель сортировки-->
+    <main>
+        <div class="wrap">
+            <section class="section-card">
+                <p class="eyebrow">Путеводитель</p>
+                <h1 class="page-title">Точки притяжения</h1>
+                <p class="lead">Выберите объект — карточки можно сортировать по местности или по алфавиту. Внутри каждой карточки есть ссылка на подробное описание.</p>
+
                 <div class="sort-panel">
                     <span class="sort-label">Сортировка:</span>
-                    <button class="sort-btn active" data-sort="location">По местности</button>
-                    <button class="sort-btn" data-sort="alphabet">По алфавиту</button>
+                    <button class="sort-btn active" data-sort="location" type="button">По местности</button>
+                    <button class="sort-btn" data-sort="alphabet" type="button">По алфавиту</button>
                 </div>
 
-                <!--Контейнер для карточек-->
-                <div id="cards-container">
-                    <!--Карточки добавляются через JavaScript-->
-                </div>
+                <div id="cards-container"></div>
             </section>
+        </div>
+    </main>
 
-            <footer>
-                <p>Приезжайте к нам ― у нас интересно!</p>
-                <p>Разработанно в рамках проекта "АгроПритяжение", 2026</p>
-            </footer>
-        </main>
+    <footer class="site-footer">
+        <p class="footer-brand">Приезжайте к нам — у нас интересно!</p>
+        <p>Разработано в рамках проекта «АгроПритяжение», 2026</p>
+    </footer>
 
-        <!--Скрипт сортировки и вывода карточек-->
-        <script>
-        // Данные о точках агропритяжения
-        var placesData = [
-            {
-                name: "ООО «Шерья»",
-                location: "с. Шерья",
-                locationGroup: "Село Шерья",
-                description: "Один из крупнейших агрохолдингов Пермского края. Более 7 тыс. голов КРС, современная техника.",
-                image: "./IMGs/sherya.jpg",
-                link: "sherya.html"
-            },
-            {
-                name: "МБОУ СОШ «Шерьинская — Базовая школа»",
-                location: "с. Шерья",
-                locationGroup: "Село Шерья",
-                description: "Агроклассы, центр «Точка роста», гидропоника, «Босоногая тропа».",
-                image: "./IMGs/school.jpg",
-                link: "school.html"
-            },
-            {
-                name: "База отдыха «Шерья»",
-                location: "д. Рыбхоз",
-                locationGroup: "Село Шерья",
-                description: "Аренда домиков, баня, рыбалка (карп, щука, форель).",
-                image: "./IMGs/baza.jpg",
-                link: "baza.html"
-            },
-            {
-                name: "Конный клуб «Слобода»",
-                location: "с. Сергино (ООО «Урожай»)",
-                locationGroup: "Село Сергино",
-                description: "Племенной репродуктор орловских рысаков. Верховая езда, этно-кафе «Амбарчик».",
-                image: "./IMGs/sloboda.jpg",
-                link: "sloboda.html"
-            },
-            {
-                name: "ООО «Дубровинский»",
-                location: "Нытвенский район",
-                locationGroup: "Нытвенский район",
-                description: "Племенное хозяйство по разведению КРС черно-пестрой породы. 3,7 тыс. га пашни.",
-                image: "./IMGs/dubrovinsky.jpeg",
-                link: "dubrovinsky.html"
-            },
-            {
-                name: "Церковь Иконы Божией Матери Одигитрия",
-                location: "с. Шерья",
-                locationGroup: "Село Шерья",
-                description: "Церковь иконы Божией Матери Одигитрия в селе Шерья — действующий храм и объект культурного наследия. Построена в 1758–1779 годах, отреставрирована в 1991–1998 годах. Престольный праздник — 10 августа.",
-                image: "./IMGs/odigitria.jpg",
-                link: "odigitria.html"
-            }
-        ];
-
-        // Функция создания карточки
-        function createCard(place) {
-            return '<div class="card">' +
-                '<img src="' + place.image + '" alt="' + place.name + '">' +
-                '<h3>' + place.name + '</h3>' +
-                '<p class="location">📍 ' + place.location + '</p>' +
-                '<p>' + place.description + '</p>' +
-                '<a href="' + place.link + '">Подробнее</a>' +
-                '</div>';
+    <script>
+    var placesData = [
+        {
+            name: "ООО «Шерья»",
+            location: "с. Шерья",
+            locationGroup: "Село Шерья",
+            description: "Один из крупнейших агрохолдингов Пермского края. Более 7 тыс. голов КРС, современная техника.",
+            image: "./IMGs/sherya.jpg",
+            link: "sherya.html"
+        },
+        {
+            name: "МБОУ СОШ «Шерьинская — Базовая школа»",
+            location: "с. Шерья",
+            locationGroup: "Село Шерья",
+            description: "Агроклассы, центр «Точка роста», гидропоника, «Босоногая тропа».",
+            image: "./IMGs/school.jpg",
+            link: "school.html"
+        },
+        {
+            name: "База отдыха «Шерья»",
+            location: "д. Рыбхоз",
+            locationGroup: "Село Шерья",
+            description: "Аренда домиков, баня, рыбалка (карп, щука, форель).",
+            image: "./IMGs/baza.jpg",
+            link: "baza.html"
+        },
+        {
+            name: "Конный клуб «Слобода»",
+            location: "с. Сергино (ООО «Урожай»)",
+            locationGroup: "Село Сергино",
+            description: "Племенной репродуктор орловских рысаков. Верховая езда, этно-кафе «Амбарчик».",
+            image: "./IMGs/sloboda.jpg",
+            link: "sloboda.html"
+        },
+        {
+            name: "ООО «Дубровинский»",
+            location: "Нытвенский район",
+            locationGroup: "Нытвенский район",
+            description: "Племенное хозяйство по разведению КРС чёрно-пёстрой породы. 3,7 тыс. га пашни.",
+            image: "./IMGs/dubrovinsky.jpeg",
+            link: "dubrovinsky.html"
+        },
+        {
+            name: "Церковь иконы Божией Матери Одигитрия",
+            location: "с. Шерья",
+            locationGroup: "Село Шерья",
+            description: "Действующий храм и объект культурного наследия. Построен в 1758–1779 годах, отреставрирован в 1991–1998 годах. Престольный праздник — 10 августа.",
+            image: "./IMGs/odigitria.jpg",
+            link: "odigitria.html"
         }
+    ];
 
-        // Функция сортировки и отображения
-        function renderCards(sortType) {
-            var container = document.getElementById('cards-container');
-            var sortedData = placesData.slice();
+    function createCard(place) {
+        return '<article class="card">' +
+            '<img class="cover" src="' + place.image + '" alt="' + place.name + '" loading="lazy">' +
+            '<div class="card-body">' +
+            '<h3>' + place.name + '</h3>' +
+            '<p class="location">📍 ' + place.location + '</p>' +
+            '<p>' + place.description + '</p>' +
+            '<a class="more" href="' + place.link + '">Подробнее</a>' +
+            '</div></article>';
+    }
 
-            if (sortType === 'alphabet') {
-                // Сортировка по алфавиту
-                sortedData.sort(function(a, b) {
-                    return a.name.localeCompare(b.name, 'ru');
-                });
+    function renderCards(sortType) {
+        var container = document.getElementById('cards-container');
+        var sortedData = placesData.slice();
 
-                var html = '<div class="cards-container">';
-                sortedData.forEach(function(place) {
-                    html += createCard(place);
-                });
-                html += '</div>';
-                container.innerHTML = html;
-            } else {
-                // Сортировка по местности (группировка)
-                var groups = {};
-                sortedData.forEach(function(place) {
-                    if (!groups[place.locationGroup]) {
-                        groups[place.locationGroup] = [];
-                    }
-                    groups[place.locationGroup].push(place);
-                });
-
-                var html = '';
-                var groupOrder = ['Село Шерья', 'Село Сергино', 'Нытвенский район'];
-                groupOrder.forEach(function(groupName) {
-                    if (groups[groupName]) {
-                        html += '<section class="location-group">';
-                        html += '<h2 class="location-title">' + groupName + '</h2>';
-                        html += '<div class="cards-container">';
-                        groups[groupName].forEach(function(place) {
-                            html += createCard(place);
-                        });
-                        html += '</div></section>';
-                    }
-                });
-                container.innerHTML = html;
-            }
-        }
-
-        // Обработчики кнопок сортировки
-        document.querySelectorAll('.sort-btn').forEach(function(btn) {
-            btn.addEventListener('click', function() {
-                document.querySelectorAll('.sort-btn').forEach(function(b) {
-                    b.classList.remove('active');
-                });
-                this.classList.add('active');
-                renderCards(this.dataset.sort);
+        if (sortType === 'alphabet') {
+            sortedData.sort(function (a, b) {
+                return a.name.localeCompare(b.name, 'ru');
             });
+            var html = '<div class="cards-container">';
+            sortedData.forEach(function (place) {
+                html += createCard(place);
+            });
+            html += '</div>';
+            container.innerHTML = html;
+            return;
+        }
+
+        var groups = {};
+        sortedData.forEach(function (place) {
+            if (!groups[place.locationGroup]) groups[place.locationGroup] = [];
+            groups[place.locationGroup].push(place);
         });
 
-        // Первоначальный рендер (по местности)
-        renderCards('location');
-        </script>
-    </body>
+        var html = '';
+        var groupOrder = ['Село Шерья', 'Село Сергино', 'Нытвенский район'];
+        groupOrder.forEach(function (groupName) {
+            if (!groups[groupName]) return;
+            html += '<section class="location-group">';
+            html += '<h2 class="location-title">' + groupName + '</h2>';
+            html += '<div class="cards-container">';
+            groups[groupName].forEach(function (place) {
+                html += createCard(place);
+            });
+            html += '</div></section>';
+        });
+        container.innerHTML = html;
+    }
+
+    document.querySelectorAll('.sort-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            document.querySelectorAll('.sort-btn').forEach(function (b) {
+                b.classList.remove('active');
+                b.setAttribute('aria-pressed', 'false');
+            });
+            this.classList.add('active');
+            this.setAttribute('aria-pressed', 'true');
+            renderCards(this.dataset.sort);
+        });
+    });
+
+    renderCards('location');
+    </script>
+</body>
 </html>

@@ -4,47 +4,56 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ООО «Шерья» — АгроПритяжение</title>
+    <meta name="description" content="ООО «Шерья» — один из крупнейших агрохолдингов Пермского края: более 7 тыс. голов КРС, современная техника, экскурсии для туристов.">
     <link rel="icon" type="image/png" href="./IMGs/logo.png">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <header>
-        <img src="./IMGs/logo.png" alt="АгроШерья">
-        <p class="projectName"><strong>АгроПритяжение</strong></p>
-        <div class="headerLinks">
-            <a class="headerLink" href="./index.html" aria-disabled="false">Главная</a>
-            <a class="headerLink" href="./navigation.html" aria-disabled="false">Навигация</a>
-            <a class="headerLink" href="./news.html" aria-disabled="false">Новости</a>
+    <header class="site-header">
+        <img class="logo" src="./IMGs/logo.png" alt="Логотип АгроПритяжение">
+        <div class="header-title">
+            <p class="projectName">АгроПритяжение</p>
+            <span class="subtitle">Шерьинско-Чекменевское поселение</span>
         </div>
+        <nav class="headerLinks" aria-label="Основная навигация">
+            <a class="headerLink" href="./index.html">Главная</a>
+            <a class="headerLink" href="./navigation.html">Навигация</a>
+            <a class="headerLink" href="./news.html">Новости</a>
+        </nav>
     </header>
 
-    <main class="detail-page">
-        <nav class="breadcrumb">
-            <a href="navigation.html">← На главную</a>
+    <main class="wrap detail-page">
+        <nav class="breadcrumb" aria-label="Навигационная цепочка">
+            <a href="./navigation.html">← Ко всем точкам притяжения</a>
         </nav>
 
         <article class="detail-card">
-            <h1>ООО «Шерья»</h1>
-            <p class="location">📍 с. Шерья, Нытвенский район, Пермский край</p>
+            <div class="detail-hero">
+                <img src="./IMGs/sherya.jpg" alt="ООО «Шерья»" class="detail-img">
+            </div>
+            <div class="detail-inner">
+                <div class="card-top">
+                    <h1>ООО «Шерья»</h1>
+                    <p class="location">📍 с. Шерья, Нытвенский район, Пермский край</p>
+                </div>
 
-            <img src="./IMGs/sherya.jpg" alt="ООО Шерья" class="detail-img">
+                <div class="detail-text">
+                    <p><strong>ООО «Шерья»</strong> — одно из самых успешных сельскохозяйственных предприятий Пермского края. Агрохолдинг включает три крупных хозяйства и парк современной техники.</p>
 
-            <div class="detail-text">
-                <p><strong>ООО «Шерья»</strong> – одно из самых успешных сельскохозяйственных предприятий Пермского края. Агрохолдинг включает три крупных хозяйства, парк современной техники.</p>
+                    <h3>Основные показатели</h3>
+                    <ul>
+                        <li><strong>Поголовье КРС:</strong> более 7 000 голов, из них половина — дойное стадо.</li>
+                        <li><strong>Земельные угодья:</strong> 15 000 га обрабатываемой земли.</li>
+                        <li><strong>Техника:</strong> комбайны TORUM и RSM 161, тракторы Ростсельмаш 2000, кормоуборочные машины RSM F 2000, косилки KSU 1 и KSU 2.</li>
+                    </ul>
 
-                <h3>Основные показатели</h3>
-                <ul>
-                    <li><strong>Поголовье КРС:</strong> более 7 000 голов, из них половина – дойное стадо.</li>
-                    <li><strong>Земельные угодья:</strong> 15 000 га обрабатываемой земли.</li>
-                    <li><strong>Техника:</strong> комбайны TORUM и RSM 161, тракторы Ростсельмаш 2000, кормоуборочные машины RSM F 2000, косилки KSU 1 и KSU 2.</li>
-                </ul>
+                    <h3>Что посмотреть туристам</h3>
+                    <p>Экскурсия на суперсовременный комплекс по содержанию КРС и посещение ПТО (пункта технического обслуживания) с передовой техникой. Гости могут увидеть процесс производства молока в промышленных масштабах.</p>
 
-                <h3>Что посмотреть туристам</h3>
-                <p>Экскурсия на суперсовременный комплекс по содержанию КРС и посещение ПТО (пункта технического обслуживания) с передовой техникой. Гости могут увидеть процесс производства молока в промышленных масштабах.</p>
-
-                <h3>Контакты</h3>
-                <p><strong>Сайт:</strong> <a href="https://vk.com/ooosherya" target="_blank">vk.com/ooosherya</a></p>
-                <p><strong>Адрес:</strong> Пермский край, Нытвенский район, с. Шерья</p>
+                    <h3>Контакты</h3>
+                    <p class="contact-line"><strong>Сайт:</strong> <a href="https://vk.com/ooosherya" target="_blank" rel="noopener">vk.com/ooosherya</a></p>
+                    <p class="contact-line"><strong>Адрес:</strong> Пермский край, Нытвенский район, с. Шерья</p>
+                </div>
             </div>
         </article>
 
@@ -52,5 +61,10 @@
             <p>Приезжайте и убедитесь сами!</p>
         </div>
     </main>
+
+    <footer class="site-footer">
+        <p class="footer-brand">Приезжайте к нам — у нас интересно!</p>
+        <p>Разработано в рамках проекта «АгроПритяжение», 2026</p>
+    </footer>
 </body>
 </html>

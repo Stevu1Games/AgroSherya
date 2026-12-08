@@ -1,127 +1,136 @@
 <!DOCTYPE html>
 <html lang="ru">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>АгроПритяжение - новости</title>
-        <link rel="icon" type="image/png" href="./IMGs/logo.png">
-        <link rel="stylesheet" href="./style.css">
-    </head>
-    <body>
-        <header>
-            <img src="./IMGs/logo.png" alt="АгроШерья">
-            <p class="projectName"><strong>АгроПритяжение</strong></p>
-            <div class="headerLinks">
-                <a class="headerLink" href="./index.html">Главная</a>
-                <a class="headerLink" href="./navigation.html">Навигация</a>
-                <a class="headerLink" href="./news.html" aria-disabled="true">Новости</a>
-            </div>
-        </header>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>АгроПритяжение — новости</title>
+    <meta name="description" content="Новости проекта «АгроПритяжение»: обновления сайта, события и мероприятия Шерьинско-Чекменевского поселения.">
+    <link rel="icon" type="image/png" href="./IMGs/logo.png">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="site-header">
+        <img class="logo" src="./IMGs/logo.png" alt="Логотип АгроПритяжение">
+        <div class="header-title">
+            <p class="projectName">АгроПритяжение</p>
+            <span class="subtitle">Шерьинско-Чекменевское поселение</span>
+        </div>
+        <nav class="headerLinks" aria-label="Основная навигация">
+            <a class="headerLink" href="./index.html">Главная</a>
+            <a class="headerLink" href="./navigation.html">Навигация</a>
+            <a class="headerLink active" href="./news.html" aria-current="page">Новости</a>
+        </nav>
+    </header>
 
-        <main>
-            <section class="aboutProject">
-                <h1>Новости проекта:</h1>
-                <p><span class="warning">Здесь появляются свежие события</span> — экскурсии, мероприятия, обновления маршрута и всё, что происходит в Шерьинско-Чекменевском поселении.</p>
+    <main>
+        <div class="wrap">
+            <section class="section-card">
+                <p class="eyebrow">Хроника проекта</p>
+                <h1 class="page-title">Новости проекта</h1>
+                <p class="lead"><span class="accent">Здесь появляются свежие события</span> — экскурсии, мероприятия, обновления маршрута и всё, что происходит в Шерьинско-Чекменевском поселении.</p>
 
                 <div class="sort-panel">
                     <span class="sort-label">Сортировка:</span>
-                    <button class="sort-btn active" data-sort="new">Сначала свежие</button>
-                    <button class="sort-btn" data-sort="old">Сначала старые</button>
+                    <button class="sort-btn active" data-sort="new" type="button">Сначала свежие</button>
+                    <button class="sort-btn" data-sort="old" type="button">Сначала старые</button>
                 </div>
 
                 <div id="news-container"></div>
             </section>
+        </div>
+    </main>
 
-            <footer>
-                <p>Приезжайте к нам ― у нас интересно!</p>
-                <p>Разработанно в рамках проекта "АгроПритяжение", 2026</p>
-            </footer>
-        </main>
+    <footer class="site-footer">
+        <p class="footer-brand">Приезжайте к нам — у нас интересно!</p>
+        <p>Разработано в рамках проекта «АгроПритяжение», 2026</p>
+    </footer>
 
-        <script>
-        /* ============================================================
-           КАК ДОБАВИТЬ НОВОСТЬ:
-           Скопируйте один блок { ... } в начало массива newsData
-           (или в конец — всё равно отсортируется по дате) и заполните поля.
-           Поле image — необязательное: если картинки нет, уберите строку.
-           Формат даты: "2026-05-20" (год-месяц-день).
-           ============================================================ */
-        var newsData = [
-            {
-                title: "Обновление сайта",
-                date: "2026-10-12",
-                text: "Мы обновили дизайн сайта. Теперь он более удобный и понятный, так как представляет собой обычный сайт, коих множество. Интерфейс многим знакомый, поэтому проблем ни у кого не должно возникнуть.",
-                image: "./IMGs/news/updateSite.png"
-            },
-            {
-                title: "Добавление страницы новостей",
-                date: "2026-10-12",
-                text: "Мы добавили страницу новостей, где можно узнать о событиях, которые произошли с нашим проектом. Приятного просмотра!",
-                image: "./IMGs/news/addingNewsPage.png"
-            },
-            {
-                title: "Логотип сайта",
-                date: "2026-10-13",
-                text: "Мы добавили иконку (логотип) сайта. Которая изображает поле и солнце, символизируя аграрную промышленность.",
-                image: "./IMGs/news/logo.png"
-            },
-        ];
-
-        // Форматирование даты "2026-05-20" -> "20 мая 2026"
-        var MONTHS = [
-            "января", "февраля", "марта", "апреля", "мая", "июня",
-            "июля", "августа", "сентября", "октября", "ноября", "декабря"
-        ];
-
-        function formatDate(iso) {
-            var parts = iso.split("-");
-            var day = parseInt(parts[2], 10);
-            var month = MONTHS[parseInt(parts[1], 10) - 1];
-            var year = parts[0];
-            return day + " " + month + " " + year;
+    <script>
+    /* ============================================================
+       КАК ДОБАВИТЬ НОВОСТЬ:
+       Скопируйте один блок { ... } и заполните поля.
+       Поле image — необязательное: если картинки нет, уберите строку.
+       Формат даты: "2026-05-20" (год-месяц-день).
+       ============================================================ */
+    var newsData = [
+        {
+            title: "Логотип сайта",
+            date: "2026-10-13",
+            text: "Мы добавили иконку (логотип) сайта, которая изображает поле и солнце, символизируя аграрную промышленность.",
+            image: "./IMGs/news/logo.png"
+        },
+        {
+            title: "Обновление сайта",
+            date: "2026-10-12",
+            text: "Мы обновили дизайн сайта. Теперь он более удобный и понятный, так как представляет собой обычный сайт, коих множество. Интерфейс многим знакомый, поэтому проблем ни у кого не должно возникнуть.",
+            image: "./IMGs/news/updateSite.png"
+        },
+        {
+            title: "Добавление страницы новостей",
+            date: "2026-10-12",
+            text: "Мы добавили страницу новостей, где можно узнать о событиях, которые произошли с нашим проектом. Приятного просмотра!",
+            image: "./IMGs/news/addingNewsPage.png"
         }
+    ];
 
-        function createNewsCard(item) {
-            var img = item.image
-                ? '<img src="' + item.image + '" alt="' + item.title + '">'
-                : '';
-            return '<div class="card news-card">' +
-                img +
-                '<p class="news-date">🗓 ' + formatDate(item.date) + '</p>' +
-                '<h3>' + item.title + '</h3>' +
-                '<p>' + item.text + '</p>' +
-                '</div>';
-        }
+    var MONTHS = [
+        "января", "февраля", "марта", "апреля", "мая", "июня",
+        "июля", "августа", "сентября", "октября", "ноября", "декабря"
+    ];
 
-        function renderNews(sortType) {
-            var container = document.getElementById('news-container');
-            var sorted = newsData.slice();
+    function formatDate(iso) {
+        var parts = iso.split("-");
+        var day = parseInt(parts[2], 10);
+        var month = MONTHS[parseInt(parts[1], 10) - 1];
+        return day + " " + month + " " + parts[0];
+    }
 
-            sorted.sort(function(a, b) {
-                var da = new Date(a.date).getTime();
-                var db = new Date(b.date).getTime();
-                return sortType === 'old' ? da - db : db - da;
-            });
+    function createNewsCard(item, isFresh) {
+        var img = item.image
+            ? '<img class="cover" src="' + item.image + '" alt="' + item.title + '" loading="lazy">'
+            : '';
+        return '<article class="card">' +
+            img +
+            '<div class="card-body">' +
+            '<span class="news-date">🗓 ' + formatDate(item.date) +
+            (isFresh ? ' <span class="news-badge">Свежее</span>' : '') + '</span>' +
+            '<h3>' + item.title + '</h3>' +
+            '<p>' + item.text + '</p>' +
+            '</div></article>';
+    }
 
-            var html = '<div class="cards-container">';
-            sorted.forEach(function(item) {
-                html += createNewsCard(item);
-            });
-            html += '</div>';
-            container.innerHTML = html;
-        }
+    function renderNews(sortType) {
+        var container = document.getElementById('news-container');
+        var sorted = newsData.slice();
 
-        document.querySelectorAll('.sort-btn').forEach(function(btn) {
-            btn.addEventListener('click', function() {
-                document.querySelectorAll('.sort-btn').forEach(function(b) {
-                    b.classList.remove('active');
-                });
-                this.classList.add('active');
-                renderNews(this.dataset.sort);
-            });
+        sorted.sort(function (a, b) {
+            var da = new Date(a.date).getTime();
+            var db = new Date(b.date).getTime();
+            return sortType === 'old' ? da - db : db - da;
         });
 
-        renderNews('new');
-        </script>
-    </body>
+        var latest = sorted[0] ? sorted[0].date : '';
+        var html = '<div class="cards-container">';
+        sorted.forEach(function (item) {
+            html += createNewsCard(item, item.date === latest);
+        });
+        html += '</div>';
+        container.innerHTML = html;
+    }
+
+    document.querySelectorAll('.sort-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            document.querySelectorAll('.sort-btn').forEach(function (b) {
+                b.classList.remove('active');
+                b.setAttribute('aria-pressed', 'false');
+            });
+            this.classList.add('active');
+            this.setAttribute('aria-pressed', 'true');
+            renderNews(this.dataset.sort);
+        });
+    });
+
+    renderNews('new');
+    </script>
+</body>
 </html>
